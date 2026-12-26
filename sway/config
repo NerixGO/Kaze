@@ -34,7 +34,7 @@ output * bg /home/nerix/Kaze-dotfiles/wallpapers/gold_dark_wallpaper.jpg fill
 ### Idle configuration
 #
 # Example configuration:
-#
+exec mako
 # exec swayidle -w \
 #          timeout 300 'swaylock -f -c 000000' \
 #          timeout 600 'swaymsg "output * power off"' resume 'swaymsg "output * power on"' \
