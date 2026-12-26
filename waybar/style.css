@@ -1,5 +1,5 @@
 * {
-    font-family: "JetBrains Mono";
+    font-family: "JetBrains Mono", "Font Awesome 7 Free";
     font-size: 12px;
     min-height: 0;
     border: none;
@@ -38,12 +38,13 @@ window#waybar {
 
 #clock {
     font-size: 16px;
-    padding: 0;
+    padding: 0 12px;
 }
 
 #language {
-    font-size: 14px;
+    font-size: 16px;
     padding: 0 8px;
+    margin-top: -2px;
 }
 
 #wireplumber {
@@ -54,6 +55,24 @@ window#waybar {
     color: #8a938d;
 }
 
+#network {
+    font-family: "JetBrains Mono", "Material Icons Round";
+    font-size: 16px;
+    padding: 0 8px;
+}
+
+#network.disconnected, #network.disabled {
+    color: #8a938d;
+}
+
 #battery {
     padding: 0 8px;
+}
+
+#battery.charging {
+    color: #cca25f;
+}
+
+#battery.critical:not(.charging) {
+    color: #ff6b5e;
 }

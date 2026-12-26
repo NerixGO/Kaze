@@ -2,7 +2,7 @@
     "position": "top",
     "modules-left": ["sway/workspaces"],
     "modules-center": ["clock"],
-    "modules-right": ["sway/language", "wireplumber", "battery"],
+    "modules-right": ["sway/language", "wireplumber", "network", "battery"],
 
     "sway/workspaces": {
         "persistent-workspaces": {
@@ -17,7 +17,7 @@
     "clock": {
         "interval": 1,
         "format": "{:%H:%M}",
-        "tooltip-format": "{:%A, %d %B %Y\n         %H:%M:%S}"
+        "tooltip-format": "{:%A, %d %B %Y\n%H:%M:%S}"
     },
 
     "sway/language": {
@@ -35,8 +35,21 @@
         "reverse-scrolling": true
     },
 
+    "network": {
+        "interval": 10,
+        "format-wifi": "{icon}",
+        "format-icons": ["\ue4ca", "\ue4d9", "\ue63e"],
+        "format-disabled": "\ue648",
+        "format-disconnected": "\ue648",
+        "tooltip-format-wifi": "{essid}",
+        "on-click": "kitty nmtui"
+    },
+
     "battery": {
+        "full-at": 95,
+        "states": { "critical": 10 },
         "format": "{icon} {capacity}%",
+        "format-charging": "\uf0e7 {capacity}%",
         "format-icons": ["\uf244", "\uf243", "\uf242", "\uf241", "\uf240"] 
     }
 }
