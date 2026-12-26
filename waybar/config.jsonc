@@ -13,9 +13,13 @@
             "5": []
         }
     },
+    
     "clock": {
-        "format": "{:%H:%M}"
+        "interval": 1,
+        "format": "{:%H:%M}",
+        "tooltip-format": "{:%A, %d %B %Y\n         %H:%M:%S}"
     },
+
     "sway/language": {
         "format": "{short}",
         "on-click": "swaymsg input type:keyboard xkb_switch_layout next"
