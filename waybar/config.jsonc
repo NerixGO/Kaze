@@ -2,10 +2,23 @@
     "position": "top",
     "modules-left": ["sway/workspaces"],
     "modules-center": ["clock"],
-    "modules-right": ["battery"],
+    "modules-right": ["sway/language", "battery"],
 
+    "sway/workspaces": {
+        "persistent-workspaces": {
+            "1": [],
+            "2": [],
+            "3": [],
+            "4": [],
+            "5": []
+        }
+    },
     "clock": {
         "format": "{:%H:%M}"
+    },
+    "sway/language": {
+        "format": "{short}",
+        "on-click": "swaymsg input type:keyboard xkb_switch_layout next"
     },
     "battery": {
         "format": "{capacity}%"

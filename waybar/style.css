@@ -1,0 +1,51 @@
+* {
+    font-family: "JetBrains Mono";
+    font-size: 12px;
+    min-height: 0;
+    border: none;
+    border-radius: 0;
+}
+
+window#waybar {
+    background: #121614;
+    color: #f2e9d8;
+}
+
+#workspaces button {
+    padding: 3px 8px;
+    min-width: 0;
+    color: #8a938d;
+}
+
+#workspaces button:hover {
+    background: #2a312e;
+    color: #f2e9d8;
+}
+
+#workspaces button.focused {
+    background: #b8904f;
+    color: #121614;
+    font-weight: bold;
+}
+
+#workspaces button.focused:hover {
+    background: #b8904f;
+    color: #121614;
+    box-shadow: none;
+    text-shadow: none;
+    transition: none;
+}
+
+#clock {
+    font-size: 16px;
+    padding: 0;
+}
+
+#language {
+    font-size: 14px;
+    padding: 0 3px;
+}
+
+#battery {
+    padding: 0 8px;
+}
