@@ -43,7 +43,15 @@ window#waybar {
 
 #language {
     font-size: 14px;
-    padding: 0 3px;
+    padding: 0 8px;
+}
+
+#wireplumber {
+    padding: 0 8px;
+}
+
+#wireplumber.muted {
+    color: #8a938d;
 }
 
 #battery {

@@ -2,7 +2,7 @@
     "position": "top",
     "modules-left": ["sway/workspaces"],
     "modules-center": ["clock"],
-    "modules-right": ["sway/language", "battery"],
+    "modules-right": ["sway/language", "wireplumber", "battery"],
 
     "sway/workspaces": {
         "persistent-workspaces": {
@@ -24,7 +24,19 @@
         "format": "{short}",
         "on-click": "swaymsg input type:keyboard xkb_switch_layout next"
     },
+
+    "wireplumber": {
+        "format": "{icon} {volume}%",
+        "format-muted": "\uf6a9 {volume}%",
+        "format-icons": ["\uf027", "\uf028"],
+        "max-volume": 200,
+        "scroll-step": 5,
+        "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+        "reverse-scrolling": true
+    },
+
     "battery": {
-        "format": "{capacity}%"
+        "format": "{icon} {capacity}%",
+        "format-icons": ["\uf244", "\uf243", "\uf242", "\uf241", "\uf240"] 
     }
 }
