@@ -1,0 +1,24 @@
+image=/home/nerix/Kaze-dotfiles/wallpapers/gold_dark_wallpaper.jpg
+scaling=fill
+font=JetBrains Mono
+show-failed-attempts
+show-keyboard-layout
+
+indicator-idle-visible
+indicator-radius=80
+indicator-thickness=6
+
+inside-color=121614cc
+ring-color=2a312e
+key-hl-color=cca25f
+text-color=f2e9d8
+line-uses-inside
+separator-color=00000000
+
+ring-ver-color=cca25f
+inside-ver-color=121614cc
+text-ver-color=cca25f
+
+ring-wrong-color=ff6b5e
+inside-wrong-color=121614cc
+text-wrong-color=ff6b5e
