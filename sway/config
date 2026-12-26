@@ -144,11 +144,16 @@ input type:keyboard {
 #
 # Layout stuff:
 #
+
+    # Copy and paste everywhere
+    bindsym --to-code $mod+c exec wtype -M ctrl -k Insert -m ctrl
+    bindsym --to-code $mod+v exec wtype -M shift -k Insert -m shift
+
     # You can "split" the current object of your focus with
     # $mod+b or $mod+v, for horizontal and vertical splits
     # respectively.
     bindsym $mod+b splith
-    bindsym $mod+v splitv
+    bindsym $mod+Shift+v splitv
 
     # Switch the current container between different layout styles
     bindsym $mod+s layout stacking
@@ -157,6 +162,8 @@ input type:keyboard {
 
     # Make the current focus fullscreen
     bindsym $mod+f fullscreen
+
+    bindsym $mod+n exec makoctl dismiss --all
 
     # Toggle the current focus between tiling and floating mode
     bindsym $mod+Shift+space floating toggle
