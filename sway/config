@@ -236,7 +236,7 @@ bar {
 
     colors {
         statusline #ffffff
-        background #323232
+        background #181d1b
         inactive_workspace #32323200 #32323200 #5c5c5c
     }
 }
@@ -244,5 +244,8 @@ bar {
 ### Look
 default_border pixel 2
 gaps inner 5
+
+set $accent #e0b36a
+client.focused $accent $accent #181d1b $accent $accent
 
 include /etc/sway/config.d/*
