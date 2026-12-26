@@ -230,7 +230,7 @@ bindsym $mod+r mode "resize"
 #
 # Read `man 5 sway-bar` for more information about this section.
 bar {
-    swaybar_command waybar
+    # swaybar_command waybar
     position top
 
     # When the status_command prints a new line to stdout, swaybar updates.
@@ -246,9 +246,12 @@ bar {
 }
 
 ### Look
-default_border pixel 2
+default_border normal 2
 gaps inner 5
 
 client.focused $accent $accent #181d1b $accent $accent
+
+# New window style. Put # before the next line to get the old one back.
+include ~/.config/sway/borders.conf
 
 include /etc/sway/config.d/*
