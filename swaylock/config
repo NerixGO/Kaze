@@ -1,4 +1,4 @@
-image=/home/nerix/Kaze-dotfiles/wallpapers/gold_dark_wallpaper.jpg
+image=~/.config/swaylock/../wallpapers/gold_dark_wallpaper.jpg
 scaling=fill
 font=JetBrains Mono
 show-failed-attempts

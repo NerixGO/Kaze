@@ -23,7 +23,7 @@ set $menu fuzzel
 ### Output configuration
 #
 # Default wallpaper (more resolutions are available in /usr/share/backgrounds/sway/)
-output * bg /home/nerix/Kaze-dotfiles/wallpapers/gold_dark_wallpaper.jpg fill
+output * bg ~/.config/sway/../wallpapers/gold_dark_wallpaper.jpg fill
 #
 # Example configuration:
 #

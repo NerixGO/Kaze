@@ -22,13 +22,16 @@ window#waybar {
     color: #f2e9d8;
 }
 
-#workspaces button.focused {
+/* Sway calls the current workspace "focused", Hyprland calls it "active" */
+#workspaces button.focused,
+#workspaces button.active {
     background: #b8904f;
     color: #121614;
     font-weight: bold;
 }
 
-#workspaces button.focused:hover {
+#workspaces button.focused:hover,
+#workspaces button.active:hover {
     background: #b8904f;
     color: #121614;
     box-shadow: none;

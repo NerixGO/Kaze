@@ -1,8 +1,9 @@
 {
+    // Works on Sway and Hyprland: each one ignores the other's modules.
     "position": "top",
-    "modules-left": ["sway/workspaces"],
+    "modules-left": ["sway/workspaces", "hyprland/workspaces"],
     "modules-center": ["clock"],
-    "modules-right": ["sway/language", "wireplumber", "network", "battery"],
+    "modules-right": ["sway/language", "hyprland/language", "wireplumber", "network", "battery"],
 
     "sway/workspaces": {
         "persistent-workspaces": {
@@ -14,6 +15,10 @@
         }
     },
     
+    "hyprland/workspaces": {
+        "persistent-workspaces": { "*": 5 }
+    },
+
     "clock": {
         "interval": 1,
         "format": "{:%H:%M}",
@@ -23,6 +28,11 @@
     "sway/language": {
         "format": "{short}",
         "on-click": "swaymsg input type:keyboard xkb_switch_layout next"
+    },
+
+    "hyprland/language": {
+        "format": "{short}",
+        "on-click": "hyprctl switchxkblayout all next"
     },
 
     "wireplumber": {
