@@ -35,6 +35,10 @@ output * bg /home/nerix/Kaze-dotfiles/wallpapers/gold_dark_wallpaper.jpg fill
 #
 # Example configuration:
 exec mako
+exec swayidle -w \
+    timeout 300 'gtklock -d' \
+    timeout 600 'swaymsg "output * power off"' resume 'swaymsg "output * power on"' \
+    before-sleep 'gtklock -d'
 # exec swayidle -w \
 #          timeout 300 'swaylock -f -c 000000' \
 #          timeout 600 'swaymsg "output * power off"' resume 'swaymsg "output * power on"' \
@@ -87,6 +91,9 @@ input type:keyboard {
 
     # Reload the configuration file
     bindsym $mod+Shift+c reload
+
+    bindsym XF86PowerOff exec gtklock -d
+    bindsym $mod+Escape exec gtklock -d
 
     # Exit sway (logs you out of your Wayland session)
     bindsym $mod+Shift+e exec swaynag -t warning -m 'You pressed the exit shortcut. Do you really want to exit sway? This will end your Wayland session.' -B 'Yes, exit sway' 'swaymsg exit'
