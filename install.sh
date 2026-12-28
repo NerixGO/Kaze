@@ -73,6 +73,12 @@ for name in "${FOLDERS[@]}"; do
     echo "    $name: linked"
 done
 
+# ---- Colors (written by theme.sh, so they are not in git)
+if [[ ! -e "$KAZE/sway/colors.conf" ]]; then
+    say "Setting the gold theme"
+    "$KAZE/sway/theme.sh" gold
+fi
+
 # ---- Power button
 if [[ ! -e /etc/systemd/logind.conf.d/kaze.conf ]]; then
     echo
