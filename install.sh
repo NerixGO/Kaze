@@ -26,6 +26,7 @@ PACKAGES=(
     brightnessctl NetworkManager-tui            # brightness, Wi-Fi menu
     jetbrains-mono-fonts fontawesome-7-free-fonts
     curl fontconfig
+    Thunar gvfs tumbler                         # files, trash and USB, previews
 )
 
 say()  { printf '\e[33m==>\e[0m %s\n' "$*"; }
