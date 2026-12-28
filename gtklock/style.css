@@ -19,6 +19,23 @@ window {
     color: #f2e9d8;
 }
 
+#input-label {
+    color: #8a938d;
+}
+
+#unlock-button {
+    background: #b8904f;
+    color: #121614;
+    border: none;
+    box-shadow: none;
+    text-shadow: none;
+    padding: 6px 16px;
+}
+
+#unlock-button:hover {
+    background: #cca25f;
+}
+
 #input-field {
     background: rgba(18, 22, 20, 0.8);
     border: 1px solid #cca25f;
