@@ -23,7 +23,8 @@ PACKAGES=(
     kitty neovim                                # terminal, editor
     Thunar gvfs tumbler                         # files, trash and USB, previews
     adw-gtk3-theme papirus-icon-theme           # dark apps
-    wtype wl-clipboard grim slurp               # copy/paste keys, screenshots
+    wtype wl-clipboard cliphist jq              # copy/paste keys, clipboard history
+    grim slurp                                  # screenshots
     wireplumber pulseaudio-utils playerctl      # sound and media keys
     brightnessctl NetworkManager-tui            # brightness, Wi-Fi menu
     jetbrains-mono-fonts fontawesome-7-free-fonts

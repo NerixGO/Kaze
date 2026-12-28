@@ -37,10 +37,15 @@ input type:keyboard {
 ### Start with Sway
 exec mako
 
+# Remember everything I copy: text and pictures need one line each
+exec wl-paste --type text/plain --watch cliphist store
+exec wl-paste --type image --watch cliphist store
+
 # Lock after 5 minutes, screen off after 10, lock before sleep
+# Only the backlight goes off: after "output * power off" a MacBook screen never comes back
 exec swayidle -w \
     timeout 300 '$lock' \
-    timeout 600 'swaymsg "output * power off"' resume 'swaymsg "output * power on"' \
+    timeout 600 'brightnessctl -q -s set 0' resume 'brightnessctl -q -r' \
     before-sleep '$lock'
 
 ### Bar
