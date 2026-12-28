@@ -1,7 +1,7 @@
+# Colors: only this file changes with the theme
+include=~/.config/mako/colors
+
 font=JetBrains Mono 10
-background-color=#121614
-text-color=#f2e9d8
-border-color=#cca25f
 border-size=1
 padding=10
 outer-margin=8
@@ -9,9 +9,6 @@ width=280
 max-visible=3
 default-timeout=5000
 
-[urgency=low]
-border-color=#2a312e
-
+# Important ones stay until you close them
 [urgency=critical]
-border-color=#ff6b5e
 default-timeout=0

@@ -1,7 +1,11 @@
 # Kaze: Sway
-#   config     programs, screen, keyboard and touchpad (this file)
-#   keys.conf  all shortcuts
-#   look.conf  colors, borders, gaps, window rules
+#   config       programs, screen, keyboard and touchpad (this file)
+#   keys.conf    all shortcuts
+#   look.conf    borders, gaps, window rules
+#   colors.conf  colors and wallpaper
+
+### Colors: only this file changes with the theme
+include ~/.config/sway/colors.conf
 
 ### Programs
 set $term kitty
@@ -10,7 +14,7 @@ set $file thunar
 set $lock gtklock -d
 
 ### Screen
-output * bg ~/.config/sway/../wallpapers/gold_dark_wallpaper.jpg fill
+output * bg $wallpaper fill
 
 ### Touchpad
 input type:touchpad {

@@ -15,10 +15,10 @@ CONFIG="${XDG_CONFIG_HOME:-$HOME/.config}"
 FONTS="${XDG_DATA_HOME:-$HOME/.local/share}/fonts"
 BACKUP="$HOME/kaze-backup-$(date +%Y%m%d-%H%M%S)"
 
-FOLDERS=(sway waybar kitty fuzzel mako gtklock swaylock nvim)
+FOLDERS=(sway waybar kitty fuzzel mako gtklock nvim)
 
 PACKAGES=(
-    sway swaybg swayidle swaylock gtklock       # desktop and lock screen
+    sway swaybg swayidle gtklock                # desktop and lock screen
     waybar fuzzel mako libnotify                # bar, launcher, notifications
     kitty neovim                                # terminal, editor
     Thunar gvfs tumbler                         # files, trash and USB, previews

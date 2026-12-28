@@ -1,0 +1,11 @@
+# Kaze: notification colors
+
+background-color=#121614
+text-color=#f2e9d8
+border-color=#cca25f
+
+[urgency=low]
+border-color=#2a312e
+
+[urgency=critical]
+border-color=#ff6b5e
