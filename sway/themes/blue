@@ -6,3 +6,29 @@ accent=7aa8d8
 accent2=5c8fb8
 alert=ff6b5e
 wallpaper=blue_dark_wallpaper.jpg
+
+# Terminal: normal, then bright
+# black
+color0=28303b
+color8=5b6675
+# red
+color1=f07178
+color9=ff959b
+# green
+color2=8fce9b
+color10=b0e3b9
+# yellow
+color3=e6c07b
+color11=f5d79c
+# blue
+color4=6ab0f3
+color12=95c8ff
+# magenta
+color5=c099e8
+color13=d8b9f7
+# cyan
+color6=5fcfd6
+color14=8ce4ea
+# white
+color7=c5cdd9
+color15=eef2f7

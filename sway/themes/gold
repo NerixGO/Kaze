@@ -6,3 +6,29 @@ accent=cca25f
 accent2=b8904f
 alert=ff6b5e
 wallpaper=gold_dark_wallpaper.jpg
+
+# Terminal: normal, then bright
+# black
+color0=2a312e
+color8=5c6963
+# red
+color1=ff6b5e
+color9=ff8f80
+# green
+color2=a6d65c
+color10=c0ea7c
+# yellow
+color3=ffc24b
+color11=ffd67d
+# blue
+color4=5cb8e6
+color12=86d0f5
+# magenta
+color5=e58ac0
+color13=f5abd6
+# cyan
+color6=4fd6b0
+color14=7febcb
+# white
+color7=c3ccc6
+color15=eef2ef

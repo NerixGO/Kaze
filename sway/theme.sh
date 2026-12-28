@@ -3,6 +3,17 @@
 # Each file in themes/ is one theme. To make a new one, copy a file and change it.
 
 config="$HOME/.config"
+
+# "theme.sh menu" shows the themes in a list (Cmd+O)
+if [ "$1" = menu ]; then
+    # While it is open, moving the mouse must not change the window
+    swaymsg -q focus_follows_mouse no
+    choice=$(ls "$config/sway/themes" | fuzzel --dmenu --placeholder "Choose a theme")
+    swaymsg -q focus_follows_mouse yes
+    [ -n "$choice" ] && exec "$0" "$choice"
+    exit
+fi
+
 theme="$config/sway/themes/$1"
 
 if [ ! -f "$theme" ]; then
@@ -45,6 +56,23 @@ foreground #$text
 cursor #$accent
 selection_background #$accent
 selection_foreground #$bg
+
+color0 #$color0
+color1 #$color1
+color2 #$color2
+color3 #$color3
+color4 #$color4
+color5 #$color5
+color6 #$color6
+color7 #$color7
+color8 #$color8
+color9 #$color9
+color10 #$color10
+color11 #$color11
+color12 #$color12
+color13 #$color13
+color14 #$color14
+color15 #$color15
 EOF
 
 # ---- App menu
@@ -76,6 +104,24 @@ border-color=#$line
 [urgency=critical]
 border-color=#$alert
 EOF
+
+# ---- Thunar and other GTK apps (they change when you open them again)
+gtk="$config/gtk-3.0"
+mkdir -p "$gtk"
+cat > "$gtk/kaze.css" <<EOF
+@define-color accent_color #$accent;
+@define-color accent_bg_color #$accent2;
+@define-color accent_fg_color #$bg;
+@define-color window_bg_color #$bg;
+@define-color view_bg_color #$bg;
+@define-color headerbar_bg_color #$bg;
+@define-color sidebar_bg_color #$bg;
+@define-color popover_bg_color #$line;
+EOF
+if ! grep -qs kaze.css "$gtk/gtk.css"; then
+    old=$(cat "$gtk/gtk.css" 2>/dev/null)
+    printf '@import "kaze.css";\n%s\n' "$old" > "$gtk/gtk.css"
+fi
 
 # ---- Show it. fuzzel and gtklock read their colors each time they open.
 if [ -n "$SWAYSOCK" ]; then

@@ -1,0 +1,34 @@
+bg=111613
+text=e6f0e8
+quiet=87968c
+line=27332c
+accent=7fc49a
+accent2=5fa67c
+alert=ff6b5e
+wallpaper=green_dark_wallpaper.jpg
+
+# Terminal: normal, then bright
+# black
+color0=27332c
+color8=5a6b61
+# red
+color1=f07c72
+color9=ffa097
+# green
+color2=8bd3a0
+color10=aee8bf
+# yellow
+color3=dcc674
+color11=efdd9b
+# blue
+color4=72b3dc
+color12=9bd0f2
+# magenta
+color5=c79adb
+color13=dfbbee
+# cyan
+color6=62cdb8
+color14=8ee6d4
+# white
+color7=c4d0c8
+color15=eef4f0
