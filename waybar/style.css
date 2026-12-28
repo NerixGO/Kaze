@@ -1,3 +1,5 @@
+@import "colors.css";
+
 * {
     font-family: "JetBrains Mono", "Font Awesome 7 Free";
     font-size: 12px;
@@ -7,33 +9,33 @@
 }
 
 window#waybar {
-    background: #121614;
-    color: #f2e9d8;
+    background: @bg;
+    color: @text;
 }
 
 #workspaces button {
     padding: 3px 8px;
     min-width: 0;
-    color: #8a938d;
+    color: @quiet;
 }
 
 #workspaces button:hover {
-    background: #2a312e;
-    color: #f2e9d8;
+    background: @line;
+    color: @text;
 }
 
 /* Sway calls the current workspace "focused", Hyprland calls it "active" */
 #workspaces button.focused,
 #workspaces button.active {
-    background: #b8904f;
-    color: #121614;
+    background: @accent2;
+    color: @bg;
     font-weight: bold;
 }
 
 #workspaces button.focused:hover,
 #workspaces button.active:hover {
-    background: #b8904f;
-    color: #121614;
+    background: @accent2;
+    color: @bg;
     box-shadow: none;
     text-shadow: none;
     transition: none;
@@ -55,7 +57,7 @@ window#waybar {
 }
 
 #wireplumber.muted {
-    color: #8a938d;
+    color: @quiet;
 }
 
 #network {
@@ -65,7 +67,7 @@ window#waybar {
 }
 
 #network.disconnected, #network.disabled {
-    color: #8a938d;
+    color: @quiet;
 }
 
 #battery {
@@ -73,9 +75,9 @@ window#waybar {
 }
 
 #battery.charging {
-    color: #cca25f;
+    color: @accent;
 }
 
 #battery.critical:not(.charging) {
-    color: #ff6b5e;
+    color: @alert;
 }
