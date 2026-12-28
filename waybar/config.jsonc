@@ -14,7 +14,7 @@
             "5": []
         }
     },
-    
+
     "hyprland/workspaces": {
         "persistent-workspaces": { "*": 5 }
     },
@@ -60,6 +60,6 @@
         "states": { "critical": 10 },
         "format": "{icon} {capacity}%",
         "format-charging": "\uf0e7 {capacity}%",
-        "format-icons": ["\uf244", "\uf243", "\uf242", "\uf241", "\uf240"] 
+        "format-icons": ["\uf244", "\uf243", "\uf242", "\uf241", "\uf240"]
     }
 }

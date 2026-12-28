@@ -21,12 +21,13 @@ PACKAGES=(
     sway swaybg swayidle swaylock gtklock       # desktop and lock screen
     waybar fuzzel mako libnotify                # bar, launcher, notifications
     kitty neovim                                # terminal, editor
+    Thunar gvfs tumbler                         # files, trash and USB, previews
+    adw-gtk3-theme                              # dark apps
     wtype wl-clipboard grim                     # copy/paste keys, screenshots
     wireplumber pulseaudio-utils playerctl      # sound and media keys
     brightnessctl NetworkManager-tui            # brightness, Wi-Fi menu
     jetbrains-mono-fonts fontawesome-7-free-fonts
     curl fontconfig
-    Thunar gvfs tumbler                         # files, trash and USB, previews
 )
 
 say()  { printf '\e[33m==>\e[0m %s\n' "$*"; }

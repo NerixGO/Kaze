@@ -3,12 +3,11 @@ background-color=#121614
 text-color=#f2e9d8
 border-color=#cca25f
 border-size=1
-default-timeout=5000
-
 padding=10
 outer-margin=8
 width=280
 max-visible=3
+default-timeout=5000
 
 [urgency=low]
 border-color=#2a312e
