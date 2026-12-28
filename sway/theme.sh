@@ -177,6 +177,35 @@ osd-border-color='#$bg'
 background-color='#$bg'
 EOF
 
+# ---- Password window (it changes after the next login)
+mkdir -p "$config/lxqt/kaze"
+conf="$config/lxqt/lxqt.conf"
+if ! grep -qs "^theme=$config/lxqt/kaze$" "$conf"; then
+    # Keep the other settings in that file, change only these two
+    old=$(grep -v -e '^\[General\]' -e '^theme=' -e '^icon_theme=' "$conf" 2>/dev/null)
+    printf '[General]\ntheme=%s\nicon_theme=Papirus-Dark\n%s\n' "$config/lxqt/kaze" "$old" > "$conf"
+fi
+cat > "$config/lxqt/kaze/lxqt-policykit-agent.qss" <<EOF
+* { font-family: "JetBrains Mono"; font-size: 10pt; color: #$text; }
+QDialog, QMessageBox { background: #$bg; min-width: 460px; }
+QDialogButtonBox { dialogbuttonbox-buttons-have-icons: 0; }
+
+QLineEdit, QComboBox {
+    background: #$line;
+    border: 1px solid #$line;
+    border-radius: 8px;
+    padding: 8px 12px;
+}
+QLineEdit:focus { border-color: #$accent; }
+QComboBox::drop-down { border: none; width: 24px; }
+QComboBox QAbstractItemView { background: #$line; selection-background-color: #$accent2; selection-color: #$bg; }
+
+QPushButton { background: #$line; border: none; border-radius: 8px; padding: 8px 18px; min-width: 70px; }
+QPushButton:hover { background: #$quiet; color: #$bg; }
+QPushButton:default { background: #$accent2; color: #$bg; }
+QPushButton:default:hover { background: #$accent; }
+EOF
+
 # ---- Show it. fuzzel and gtklock read their colors each time they open.
 if [ -n "$SWAYSOCK" ]; then
     swaymsg -q reload

@@ -24,6 +24,7 @@ PACKAGES=(
     Thunar gvfs tumbler                         # files, trash and USB, previews
     imv mpv zathura zathura-pdf-mupdf           # pictures, videos, PDFs
     file-roller thunar-archive-plugin           # zip files
+    lxqt-policykit                              # password window
     adw-gtk3-theme papirus-icon-theme           # dark apps
     wtype wl-clipboard cliphist jq              # copy/paste keys, clipboard history
     grim slurp                                  # screenshots
@@ -110,7 +111,7 @@ cat <<TEXT
   Super (Windows key, or Cmd on a Mac):
     Super+Enter  terminal          Super+Space   apps
     Super+C / V  copy / paste      Super+Escape  lock
-    Super+Shift+Q  close window    Ctrl+Space    US / RU layout
+    Super+Q      close window      Ctrl+Space    US / RU layout
 
   To change the keyboard layouts, edit xkb_layout in $CONFIG/sway/config
 TEXT

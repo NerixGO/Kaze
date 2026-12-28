@@ -37,6 +37,9 @@ input type:keyboard {
 ### Start with Sway
 exec mako
 
+# Password window for apps that need admin rights
+exec env QT_QPA_PLATFORMTHEME=gtk3 /usr/libexec/lxqt-policykit-agent
+
 # Remember everything I copy: text and pictures need one line each
 exec wl-paste --type text/plain --watch cliphist store
 exec wl-paste --type image --watch cliphist store
