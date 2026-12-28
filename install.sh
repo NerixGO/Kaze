@@ -22,7 +22,7 @@ PACKAGES=(
     waybar fuzzel mako libnotify                # bar, launcher, notifications
     kitty neovim                                # terminal, editor
     Thunar gvfs tumbler                         # files, trash and USB, previews
-    adw-gtk3-theme                              # dark apps
+    adw-gtk3-theme papirus-icon-theme           # dark apps
     wtype wl-clipboard grim                     # copy/paste keys, screenshots
     wireplumber pulseaudio-utils playerctl      # sound and media keys
     brightnessctl NetworkManager-tui            # brightness, Wi-Fi menu
