@@ -5,7 +5,7 @@
 
 ### Programs
 set $term kitty
-set $menu fuzzel
+set $menu ~/.config/sway/menu.sh
 set $file thunar
 set $lock gtklock -d
 
