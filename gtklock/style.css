@@ -1,3 +1,5 @@
+@import "colors.css";
+
 * {
     font-family: "JetBrains Mono";
 }
@@ -11,21 +13,21 @@ window {
 #clock-label {
     font-size: 110px;
     font-weight: bold;
-    color: #cca25f;
+    color: @accent;
 }
 
 #date-label {
     font-size: 18px;
-    color: #f2e9d8;
+    color: @text;
 }
 
 #input-label {
-    color: #8a938d;
+    color: @quiet;
 }
 
 #unlock-button {
-    background: #b8904f;
-    color: #121614;
+    background: @accent2;
+    color: @bg;
     border: none;
     box-shadow: none;
     text-shadow: none;
@@ -33,16 +35,16 @@ window {
 }
 
 #unlock-button:hover {
-    background: #cca25f;
+    background: @accent;
 }
 
 #input-field {
-    background: rgba(18, 22, 20, 0.8);
-    border: 1px solid #cca25f;
+    background: alpha(@bg, 0.8);
+    border: 1px solid @accent;
     padding: 8px 12px;
-    color: #f2e9d8;
+    color: @text;
 }
 
 #error-label {
-    color: #ff6b5e;
+    color: @alert;
 }
