@@ -1,0 +1,11 @@
+# Kaze: PDF viewer
+# Keys: j/k scroll, +/- zoom, / search, Ctrl+R dark page, Q close
+
+# Colors: only this file changes with the theme
+include colors
+
+set font "JetBrains Mono 10"
+set selection-clipboard clipboard
+set statusbar-home-tilde true
+# Fit the page to the window width
+set adjust-open width

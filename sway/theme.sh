@@ -106,9 +106,9 @@ border-color=#$alert
 EOF
 
 # ---- Thunar and other GTK apps (they change when you open them again)
-gtk="$config/gtk-3.0"
-mkdir -p "$gtk"
-cat > "$gtk/kaze.css" <<EOF
+for gtk in "$config/gtk-3.0" "$config/gtk-4.0"; do
+    mkdir -p "$gtk"
+    cat > "$gtk/kaze.css" <<EOF
 @define-color accent_color #$accent;
 @define-color accent_bg_color #$accent2;
 @define-color accent_fg_color #$bg;
@@ -117,11 +117,65 @@ cat > "$gtk/kaze.css" <<EOF
 @define-color headerbar_bg_color #$bg;
 @define-color sidebar_bg_color #$bg;
 @define-color popover_bg_color #$line;
+@define-color dialog_bg_color #$bg;
+@define-color window_fg_color #$text;
+@define-color view_fg_color #$text;
+@define-color headerbar_fg_color #$text;
+@define-color sidebar_fg_color #$text;
+@define-color popover_fg_color #$text;
+@define-color dialog_fg_color #$text;
 EOF
-if ! grep -qs kaze.css "$gtk/gtk.css"; then
-    old=$(cat "$gtk/gtk.css" 2>/dev/null)
-    printf '@import "kaze.css";\n%s\n' "$old" > "$gtk/gtk.css"
-fi
+    if ! grep -qs kaze.css "$gtk/gtk.css"; then
+        old=$(cat "$gtk/gtk.css" 2>/dev/null)
+        printf '@import "kaze.css";\n%s\n' "$old" > "$gtk/gtk.css"
+    fi
+done
+
+# ---- Pictures
+mkdir -p "$config/imv"
+cat > "$config/imv/config" <<EOF
+# Written by theme.sh. Keys: arrows next, +/- zoom, F full screen, Q close
+[options]
+background = $bg
+overlay_font = JetBrains Mono:11
+overlay_text_color = $text
+overlay_background_color = $bg
+EOF
+
+# ---- PDFs
+mkdir -p "$config/zathura"
+cat > "$config/zathura/colors" <<EOF
+set default-bg "#$bg"
+set default-fg "#$text"
+set statusbar-bg "#$bg"
+set statusbar-fg "#$quiet"
+set inputbar-bg "#$bg"
+set inputbar-fg "#$text"
+set notification-bg "#$bg"
+set notification-fg "#$text"
+set notification-error-bg "#$bg"
+set notification-error-fg "#$alert"
+set completion-bg "#$bg"
+set completion-fg "#$text"
+set completion-highlight-bg "#$accent2"
+set completion-highlight-fg "#$bg"
+set index-bg "#$bg"
+set index-fg "#$text"
+set index-active-bg "#$accent2"
+set index-active-fg "#$bg"
+set highlight-color "#${accent}80"
+set highlight-active-color "#${accent2}b0"
+set recolor-lightcolor "#$bg"
+set recolor-darkcolor "#$text"
+EOF
+
+# ---- Videos
+mkdir -p "$config/mpv"
+cat > "$config/mpv/colors.conf" <<EOF
+osd-color='#$accent'
+osd-border-color='#$bg'
+background-color='#$bg'
+EOF
 
 # ---- Show it. fuzzel and gtklock read their colors each time they open.
 if [ -n "$SWAYSOCK" ]; then

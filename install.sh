@@ -15,13 +15,15 @@ CONFIG="${XDG_CONFIG_HOME:-$HOME/.config}"
 FONTS="${XDG_DATA_HOME:-$HOME/.local/share}/fonts"
 BACKUP="$HOME/kaze-backup-$(date +%Y%m%d-%H%M%S)"
 
-FOLDERS=(sway waybar kitty fuzzel mako gtklock nvim)
+FOLDERS=(sway waybar kitty fuzzel mako gtklock nvim imv zathura mpv)
 
 PACKAGES=(
     sway swaybg swayidle gtklock                # desktop and lock screen
     waybar fuzzel mako libnotify                # bar, launcher, notifications
     kitty neovim                                # terminal, editor
     Thunar gvfs tumbler                         # files, trash and USB, previews
+    imv mpv zathura zathura-pdf-mupdf           # pictures, videos, PDFs
+    file-roller thunar-archive-plugin           # zip files
     adw-gtk3-theme papirus-icon-theme           # dark apps
     wtype wl-clipboard cliphist jq              # copy/paste keys, clipboard history
     grim slurp                                  # screenshots
@@ -73,6 +75,10 @@ for name in "${FOLDERS[@]}"; do
     ln -s "$KAZE/$name" "$target"
     echo "    $name: linked"
 done
+
+# ---- Default apps
+say "Choosing which app opens which files"
+"$KAZE/apps/defaults.sh"
 
 # ---- Colors (written by theme.sh, so they are not in git)
 if [[ ! -e "$KAZE/sway/colors.conf" ]]; then
