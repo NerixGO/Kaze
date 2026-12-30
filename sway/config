@@ -35,6 +35,9 @@ input type:keyboard {
 }
 
 ### Start with Sway
+# Kaze colors for windows, after GNOME used its own
+exec ~/.config/sway/look.sh kaze
+
 exec mako
 
 # Password window for apps that need admin rights

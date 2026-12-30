@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=kitty
+GenericName=Terminal
+Comment=Fast terminal
+Exec=@KAZE@/apps/kitty.sh
+TryExec=kitty
+Icon=kitty
+StartupWMClass=kitty
+Categories=System;TerminalEmulator;

@@ -4,7 +4,14 @@
 
 apps="$HOME/.local/share/applications"
 mkdir -p "$apps"
-cp "$(dirname "$(readlink -f "$0")")/kaze-edit.desktop" "$apps/"
+here=$(dirname "$(readlink -f "$0")")
+cp "$here/kaze-edit.desktop" "$apps/"
+# These two need the full path of the Kaze folder
+kaze=$(dirname "$here")
+sed "s#@KAZE@#$kaze#" "$here/kitty.desktop" > "$apps/kitty.desktop"
+# GNOME keeps its own look (see sway/look.sh)
+mkdir -p "$HOME/.config/autostart"
+sed "s#@KAZE@#$kaze#" "$here/kaze-look.desktop" > "$HOME/.config/autostart/kaze-look.desktop"
 
 use() {
     app=$1; shift
